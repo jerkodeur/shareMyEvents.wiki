@@ -1,2 +1,2 @@
 [[home]]
-- [[Définition-des-acteurs-de-l'application]]
+- [Acteurs de l'application](Définition-des-acteurs-de-l'application)
