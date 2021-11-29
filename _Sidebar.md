@@ -1,4 +1,4 @@
-[[home]]
+### [[home]]
 - [Acteurs de l'application](Définition-des-acteurs-de-l'application)
-- __User stories__
+#### USER STORIES
   - [Authentification](User-Stories---Authentification)
