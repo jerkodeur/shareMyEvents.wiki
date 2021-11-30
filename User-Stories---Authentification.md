@@ -4,7 +4,6 @@
     - [En tant qu'invité...](#en-tant-quinvité)
     - [En tant qu'utilisateur...](#en-tant-quutilisateur)
     - [En tant qu'organisateur...](#en-tant-quorganisateur)
-    - [En tant qu'administrateur...](#en-tant-quadministrateur)
 
 # User stories - Authentification
 ### En tant que visiteur...
@@ -34,13 +33,6 @@
   __OU__  
 - Je peux me connecter avec mon compte __facebook__.  
 ### En tant qu'organisateur...
-- Je peux me connecter avec mon adresse e-mail et un mot de passe  
-  __OU__  
-- Je peux me connecter avec mon compte __google__.  
-  __OU__  
-- Je peux me connecter avec mon compte __facebook__.
-
-### En tant qu'administrateur...
 - Je peux me connecter avec mon adresse e-mail et un mot de passe  
   __OU__  
 - Je peux me connecter avec mon compte __google__.  
