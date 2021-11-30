@@ -1,5 +1,5 @@
 # Définition des acteurs du projet
-Le visiteur
+### Le visiteur
 - Peut créer un compte afin de devenir utilisateur de l'application
 ### L'invité
 - Renseigne sa disponibilité et participe aux différentes intéractions de l'évènement.
