@@ -1,4 +1,5 @@
 <a name="top"></a>
+#### **Sommaire**
 - [En tant que visiteur...](#en-tant-que-visiteur)
 - [En tant qu'invité, je peux...](#en-tant-quinvité-je-peux)
 - [En tant qu'utilisateur, je peux...](#en-tant-quutilisateur-je-peux)
