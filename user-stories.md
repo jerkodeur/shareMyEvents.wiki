@@ -46,7 +46,7 @@
 - **Donner ma préférence pour la date d'un évènement si un sondage a été lancé**
 - **Participer aux intéractions de l'évènement**
 - **Voir la liste des invités de l'évènement**
-- **Voir le status des invités**
+- **Voir le statut des invités**
 - **Contacter l'organisateur de l'évènement**
 - **Consulter les dernières activités de l'évènement**## Modules
 
@@ -63,7 +63,7 @@
 - **Modifier les informations de l'évènement**
 - **Gérer les différents modules nécessaires à l'évènement**
 - **Gérer les invités**
-- **Voir le status des invités**
+- **Voir le statut des invités**
 - **Relancer les invitations non confirmées**
 - **Consulter les dernières activités de mon évènement**
 - **Annuler un évènement**
