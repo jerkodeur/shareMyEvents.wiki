@@ -1,3 +1,3 @@
 ### [[home]]
-- [[Acteurs]]
+- [Acteurs](actors)
 - [User stories](user-stories)
