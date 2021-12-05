@@ -4,7 +4,7 @@
 - Peut créer un compte afin de devenir utilisateur de l'application.
 - Peut participer à un évènement en ayant un id unique d'évènement et en renseignant son courriel.
 ### L'invité
-> `Est invité à rejoindre un évènement après avoir cliqué sur un lien d'invitation`
+> `Est invité à rejoindre un évènement après avoir cliqué sur un lien d'invitation ou après avoir renseigné d'un id unique d'évènement`
 - Renseigne sa disponibilité quand à sa participation à un évènement auquel il est invité.
 ### Le participant
 > `A confirmé sa présence à un évènement`
