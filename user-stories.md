@@ -58,7 +58,7 @@
 
 [![Haut de page](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Faenza-go-top.svg/32px-Faenza-go-top.svg.png "Haut de page")](#top)
 
-## En tant qu'[organisateur](wiki/actors#lorganisateur), je peux...
+## En tant qu'[organisateur](actors#lorganisateur), je peux...
 - **Proposer un sondage pour définir une date d'évènement**
 - **Modifier les informations de l'évènement**
 - **Gérer les différents modules nécessaires à l'évènement**
