@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 #### **User stories**
-- [En tant que visiteur...](#en-tant-que-visiteur)
+- [En tant que visiteur](#en-tant-que-visiteur)
 - [En tant qu'invité je peux...](#en-tant-quinvité-je-peux)
 - [En tant qu'utilisateur, je peux...](#en-tant-quutilisateur-je-peux)
 - [En tant que participant, je peux...](#en-tant-que-participant-je-peux)
@@ -11,8 +11,8 @@
     - [Modules](#modules-1)
       - [QAQ (Qui amène quoi)](#qaq-qui-amène-quoi-1)
 
-## En tant que [visiteur]...
--  **Je peux me créer un compte** avec (au choix):
+## En tant que [visiteur](actors#le-visiteur)
+ompte** avec (au choix):
    - Mon adresse e-mail, un mot de passe et une **vérification supplémentaire**.
    - Mon compte **google**.
    - Mon compte **facebook**.
