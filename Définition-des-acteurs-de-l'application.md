@@ -1,11 +1,19 @@
 # Définition des acteurs du projet
 ### Le visiteur
-- Peut créer un compte afin de devenir utilisateur de l'application
+> `Arrive sur le site sans avoir cliqué sur un lien d'évènement et n'est pas connecté à l'application`
+- Peut créer un compte afin de devenir utilisateur de l'application.
+- Peut participer à un évènement en ayant un id unique d'évènement et en renseignant son courriel.
 ### L'invité
-- Renseigne sa disponibilité et participe aux différentes intéractions de l'évènement.
-- Peut créer un compte afin de devenir utilisateur de l'application
+> `Est invité à rejoindre un évènement après avoir cliqué sur un lien d'invitation`
+- Renseigne sa disponibilité quand à sa participation à un évènement auquel il est invité.
+### Le participant
+> `A confirmé sa présence à un évènement`
+- Participe aux différentes interactions de l'évènement.
 ### L'utilisateur
+> `L'utilisateur possède un compte sur l'application et est actuellement connecté`
 - Il peut personnaliser ses informations personnelles et de gérer les évènements auxquels il participe. 
-### L'organisateur 
-- Son rôle est de créer un évènement, de sélectionner les modules nécessaires à celui-ci, et d'en définir les options. 
-- Il doit être enregistré et connecté pour pouvoir lancer un évènement.
+- Il peut créer un évènement.
+### L'organisateur
+> `Utilisateur ayant créé un évènement`
+- Il définit les modalités, modules et options d'un évènement, et en sélectionne des invités. 
+- Il doit être enregistré et connecté afin de pouvoir lancer un évènement.
