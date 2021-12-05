@@ -15,5 +15,5 @@
 - Il peut créer un évènement.
 ### L'organisateur
 > `Utilisateur ayant créé un évènement`
-- Il définit les modalités, modules et options d'un évènement, et en sélectionne des invités. 
+- Il définit les modalités, modules et options d'un évènement, et en sélectionne les invités. 
 - Il doit être enregistré et connecté afin de pouvoir lancer un évènement.
