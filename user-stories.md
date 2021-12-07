@@ -48,7 +48,7 @@
 - **Voir la liste des invités de l'évènement**
 - **Voir le statut des invités**
 - **Contacter l'organisateur de l'évènement**
-- **Consulter les dernières activités de l'évènement**## Modules
+- **Consulter les dernières activités de l'évènement**
 
 #### Modules
 ##### QAQ (Qui amène quoi)
