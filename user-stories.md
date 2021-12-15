@@ -11,8 +11,8 @@
     - [Modules](#modules-1)
       - [QAQ (Qui amène quoi)](#qaq-qui-amène-quoi-1)
 
-## En tant que [visiteur](actors#le-visiteur)...
--  **Je peux me créer un compte** avec (au choix):
+## En tant que [visiteur](actors#le-visiteur)…
+-  **Je peux me créer un compte** avec (au choix): 
    - Mon adresse e-mail, un mot de passe et une **vérification supplémentaire**.
    - Mon compte **google**.
    - Mon compte **facebook**.
@@ -26,14 +26,15 @@
 
 [![Haut de page](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Faenza-go-top.svg/32px-Faenza-go-top.svg.png "Haut de page")](#top)
 
-## En tant qu'[invité](actors#linvit%C3%A9), je peux...
+## En tant qu'[invité](actors#linvit%C3%A9), je peux…
 - **Renseigner ma disponibilité à l'évènement auquel j'ai été convié**
 - **Donner ma préférence pour la date d'un l'évènement si un sondage a été lancé**
 - **Contacter l'organisateur de l'application**
 
-## En tant qu'[utilisateur](actors#lutilisateur), je peux...
+## En tant qu'[utilisateur](actors#lutilisateur), je peux…
+- **Me déconnecter**
 - **Créer un nouvel évènement**
-- **Gérer les évènements auquels je participe**
+- **Gérer les évènements auquel je participe**
 - **Gérer mes informations personnelles**
 - **Gérer ma liste de contacts**
 - **Promouvoir l'application**
@@ -41,10 +42,10 @@
 
 [![Haut de page](https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Faenza-go-top.svg/32px-Faenza-go-top.svg.png "Haut de page")](#top)
 
-## En tant que [participant](actors#le-participant), je peux...
+## En tant que [participant](actors#le-participant), je peux…
 - **Modifier ma disponibilité à un évènement**
 - **Donner ma préférence pour la date d'un évènement si un sondage a été lancé**
-- **Participer aux intéractions de l'évènement**
+- **Participer aux interactions de l'évènement**
 - **Voir la liste des invités de l'évènement**
 - **Voir le statut des invités**
 - **Contacter l'organisateur de l'évènement**
