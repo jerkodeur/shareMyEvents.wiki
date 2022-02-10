@@ -4,12 +4,11 @@ Etude réalisée en effectuant une recherche google sur le thème de partage d'�
 * Sous thème recherché: `Qui amène quoi lors de l'organisation d'un repas`
 
 # Sites comparatifs
-**4 Sites ont retenus mon attention**:
+**3 Sites ont retenus mon attention**:
 
 * [Qui prend quoi?](https://www.qui-prend-quoi.com/liste/04detu0nq)
 * [kiapportekoi](https://www.kiapportekoi.fr/)
 * [Easy party](https://www.easy-party.fr/fr/)
-* [Dooliz](https://dooliz.com/)
 
 # Analyses des sites sélectionnés
 ## 1. [Qui prend Quoi](https://www.qui-prend-quoi.com/liste/04detu0nq)
@@ -78,3 +77,39 @@ Permet de créer une liste collaborative basique, partage de lien aux invités, 
 * Donner la possibilité de ne pas définir les besoins de l'évènement, ainsi chacun renseigne ce qu'il veut amener
 * Espace réservé aux avis utilisateurs de l'application 
 
+## 3. [Easy party](https://www.easy-party.fr/fr/)
+#### Type d'application
+Organisation d'évènements avec ou sans partage de repas.
+#### Slogan
+> L'organisation de micro-évènements la plus simple du monde!
+#### Phrase d'accroche
+> Marre des tableaux Excel ?
+> Avec Easy Party créez votre événement en quelques secondes et obtenez le lien secret à partager avec les futurs participants.
+Centralisez toutes les informations de la soirée et suscitez l’envie !
+#### Notation (sur 5)
+* Facilité d'utilisation: `****`
+* Usabilité: `****`
+* Interface: `****`
+* Fonctionnalité: `****`
+* Création d'évènement: `***`
+* Partage de repas: `****`
+* Gestion des invités: `***`
+* Gestion du calendrier: `**`
+* Niveau de détail des informations de l'évènement: `***`
+#### Particularités
+* Démonstration de l'application en vidéo
+* Possibilité de donner son avis dans un menu s'ouvrant sur le coté de la page 
+* Chat d'évènement
+#### Points sur lesquels tirer profit
+* Captcha "je ne suis pas un robot" lors de la création de compte
+* Indication des allergènes
+* Menu accordéon avec les catégories du QAQ
+* Indication du nombre de personnes pour les plats que l'on ramène à manger
+#### Points à ne pas reproduire
+* Pas de possibilité de rajouter de nouvelles catégories au QAQ
+* Obligation de passer par son propre logiciel de messagerie pour contacter l'organisateur
+* Pas de possibilité de garder en mémoire ses amis / invités
+* Pas moyen de se connecter via les réseaux sociaux ou google
+#### Idées pour mon application
+* Possibilité d'ajouter une image pour l'évènement
+* Onglet d'évènement (QAQ/Invités/Chat) dans un sous-menu
